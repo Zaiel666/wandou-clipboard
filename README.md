@@ -4,11 +4,13 @@
 
 一款为 Windows 设计的本地剪贴板工具。写文章、做图文或剪视频时，先连续复制几段文字和参考图，再按 **Alt + Q** 打开小面板，找回需要的那一条。
 
-**[下载 Windows 64 位安装包](https://github.com/Zaiel666/wandou-clipboard/releases/latest)**　·　[查看版本记录](https://github.com/Zaiel666/wandou-clipboard/releases)　·　[激活说明](https://wandou-clipboard-activate.companion-hub.workers.dev/)
+**[国内下载 · 蓝奏云](https://wwami.lanzouq.com/b00eh7h2mb)**　提取码 **clsb**
+
+**[GitHub 下载 Windows 64 位安装包](https://github.com/Zaiel666/wandou-clipboard/releases/latest)**　·　[查看版本记录](https://github.com/Zaiel666/wandou-clipboard/releases)　·　[激活说明](https://wandou-clipboard-activate.companion-hub.workers.dev/)
 
 ## 第一次使用
 
-1. 打开上面的下载页，在 Assets 中选择以 `-Setup.exe` 结尾的安装包。
+1. 在蓝奏云选择版本号最新的「完整安装」ZIP，解压后运行以 `-Setup.exe` 结尾的文件。也可直接在 GitHub Releases 的 Assets 下下载安装程序。
 2. 安装完成后，选择是否自动记录此后复制的文字和图片。也可以只在面板内按 Ctrl + V 手动收录。
 3. 按 Alt + Q 呼出面板，搜索或用方向键选中记录，按 Enter 复制，回到原来的应用粘贴。
 
@@ -49,7 +51,7 @@
 
 从 0.5.0 起，默认在启动后和运行期间每天检查 GitHub 更新。发现新版会提示，确认后下载安装。可在「关于与激活」关闭自动检查，或手动检查更新。
 
-旧版首次升级请退出后运行新版安装包，无需先卸载。如需本地更新，请将同版本的 `.exe` 和 `.exe.json` 下载到同一文件夹。应用内更新会校验作者签名与安装包 SHA-256。
+更新时请先退出软件，无需卸载。已安装 0.5.0 及以后版本且运行组件一致的电脑，可以选择以 `-QuickUpdate.exe` 结尾的轻量更新包。首次使用、旧版或提示不兼容时请选完整安装包。国内下载入口也在「设置 → 关于与激活」和软件更新窗口中。如需本地更新，请将同版本的 `.exe` 和 `.exe.json` 下载到同一文件夹。应用内更新会校验作者签名与安装包 SHA-256。
 
 本仓库用于发布 Windows 安装包、更新信息和使用说明。
 
