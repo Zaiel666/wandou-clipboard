@@ -6,15 +6,15 @@
 
 **[国内下载 · 蓝奏云](https://wwami.lanzouq.com/b00eh7h2mb)**　提取码 **clsb**
 
-**[GitHub 直接下载 · Windows 64 位](https://github.com/Zaiel666/wandou-clipboard/releases/download/v0.5.1/Wandou-Clipboard-0.5.1-Setup.exe)**　·　[查看版本记录](https://github.com/Zaiel666/wandou-clipboard/releases)　·　[激活说明](https://wandou-clipboard-activate.companion-hub.workers.dev/)
+**[GitHub 直接下载 · Windows 64 位](https://github.com/Zaiel666/wandou-clipboard/releases/download/v0.5.5/Wandou-Clipboard-0.5.5-Setup.exe)**　·　[查看版本记录](https://github.com/Zaiel666/wandou-clipboard/releases)
 
 ## 第一次使用
 
 1. 首次安装和升级都用同一个安装程序。点击上方链接直接下载，使用蓝奏云时先解压 ZIP，再双击以 `-Setup.exe` 结尾的文件。
 2. 安装完成后，选择是否自动记录此后复制的文字和图片。也可以只在面板内按 Ctrl + V 手动收录。
-3. 按 Alt + Q 呼出面板，搜索或用方向键选中记录，按 Enter 复制，回到原来的应用粘贴。
+3. 先点一下要输入的地方，再按 Alt + Q 呼出面板。双击文字或图片即可粘贴，不会自动发送。只想复制时，选中后按 Enter。
 
-关闭窗口后软件会留在系统托盘。单击图标显示或隐藏窗口，右键可打开设置、检查更新或退出软件。
+切回其他应用时面板自动收起。需要连续粘贴时，点击顶部图钉固定窗口，再点一次恢复自动隐藏。关闭窗口后软件会留在系统托盘。单击图标显示或隐藏窗口，右键可打开设置、检查更新或退出软件。
 
 ## 用起来更顺手
 
@@ -26,6 +26,9 @@
 | 搜索记录 | / 或 Ctrl + F |
 | 预览图片或长文本 | 悬停图标，或选中后按空格 |
 | 选中并复制 | ↑、↓ 和 Enter |
+| 粘贴到原输入框 | 双击或 Ctrl + Enter，可在设置中关闭双击粘贴 |
+| 逐条粘贴队首 | Ctrl + Shift + Enter，成功后取出 |
+| 从图片提取文字 | 打开图片详情，选择提取文字 |
 | 返回或收起 | Esc |
 
 常用语支持模板。多张参考图、几段文案可以加入队列，按顺序取用。设置里可选小、中、大、完整四种默认视图，切换深浅主题、开启紧凑列表和开机自启。
