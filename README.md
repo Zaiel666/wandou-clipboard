@@ -4,15 +4,17 @@
 
 一款为 Windows 设计的本地剪贴板工具。写文章、做图文或剪视频时，先连续复制几段文字和参考图，再按 **Alt + Q** 打开小面板，找回需要的那一条。
 
-**[国内下载 · 蓝奏云](https://wwami.lanzouq.com/b00eh7h2mb)**　提取码 **clsb**
+**[GitHub 直接下载 · 0.5.6 · Windows 64 位](https://github.com/Zaiel666/wandou-clipboard/releases/download/v0.5.6/Wandou-Clipboard-0.5.6-Setup.exe)**　·　[查看版本记录](https://github.com/Zaiel666/wandou-clipboard/releases)
 
-**[GitHub 直接下载 · Windows 64 位](https://github.com/Zaiel666/wandou-clipboard/releases/download/v0.5.5/Wandou-Clipboard-0.5.5-Setup.exe)**　·　[查看版本记录](https://github.com/Zaiel666/wandou-clipboard/releases)
+**[国内备用下载 · 蓝奏云](https://wwami.lanzouq.com/b00eh7h2mb)**　提取码 **clsb**。如备用包版本较早，可在软件中选择「检查更新」。
 
 ## 第一次使用
 
 1. 首次安装和升级都用同一个安装程序。点击上方链接直接下载，使用蓝奏云时先解压 ZIP，再双击以 `-Setup.exe` 结尾的文件。
 2. 安装完成后，选择是否自动记录此后复制的文字和图片。也可以只在面板内按 Ctrl + V 手动收录。
-3. 先点一下要输入的地方，再按 Alt + Q 呼出面板。双击文字或图片即可粘贴，不会自动发送。只想复制时，选中后按 Enter。
+3. 先点击目标输入框，看到光标后按 **Alt + Q** 呼出面板。双击记录正文或图片缩略图，内容会粘贴到原输入框，不会自动发送。只想复制时，点击右侧复制按钮或选中后按 Enter。
+
+图片需要目标输入框本身支持粘贴图片。如果面板提示「已复制」，点回输入框按 Ctrl + V 即可。
 
 切回其他应用时面板自动收起。需要连续粘贴时，点击顶部图钉固定窗口，再点一次恢复自动隐藏。关闭窗口后软件会留在系统托盘。单击图标显示或隐藏窗口，右键可打开设置、检查更新或退出软件。
 
