@@ -4,7 +4,7 @@
 
 一款为 Windows 设计的本地剪贴板工具。写文章、做图文或剪视频时，先连续复制文字、参考图和文件，再按 **Alt + Q** 打开小面板，找回需要的那一条。
 
-**[GitHub 直接下载 · 0.5.7 · Windows 64 位](https://github.com/Zaiel666/wandou-clipboard/releases/download/v0.5.7/Wandou-Clipboard-0.5.7-Setup.exe)**　·　[查看版本记录](https://github.com/Zaiel666/wandou-clipboard/releases)
+**[GitHub 直接下载 · 0.5.8 · Windows 64 位](https://github.com/Zaiel666/wandou-clipboard/releases/download/v0.5.8/Wandou-Clipboard-0.5.8-Setup.exe)**　·　[查看版本记录](https://github.com/Zaiel666/wandou-clipboard/releases)
 
 **[国内备用下载 · 蓝奏云](https://wwami.lanzouq.com/b00eh7h2mb)**　提取码 **clsb**。如备用包版本较早，可在软件中选择「检查更新」。
 
@@ -17,6 +17,12 @@
 图片和文件需要目标应用本身支持相应的粘贴操作。如果面板提示「已复制」，点回输入框按 Ctrl + V 即可。
 
 切回其他应用时面板自动收起。需要连续粘贴时，点击顶部图钉固定窗口，再点一次恢复自动隐藏。关闭窗口后软件会留在系统托盘。单击图标显示或隐藏窗口，右键可打开设置、检查更新或退出软件。
+
+## 使用后自动前移
+
+从历史里复制文字、图片或文件，或双击粘贴后，刚用过的记录会排到置顶内容下方。置顶之间的顺序不变，重复使用也不会新增记录。点击复制按钮、按 Enter 或 Ctrl + Enter 都适用。单击选中和悬停预览不会改变顺序。
+
+这项功能默认开启。普通记录从上次成功使用起重新计算保留时间。关闭「设置 → 常规 → 使用后自动前移」后，再次使用历史记录不会改变排序或延长保留时间。
 
 ## 快速找回复制过的文件
 
